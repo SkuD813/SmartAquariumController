@@ -44,8 +44,8 @@ A projekt kódja C++ nyelven készült az Arduino IDE irányelvei alapján. A ha
 - valamint a reléket és hűtést/fűtést szimuláló színes LED-ek (Piros, kék, sárga, fehér).
 
 
-***ide majd egy kep link jon***
-![AquaSmart Áramkör](images/Kép1.png)
+![AquaSmart Áramkör](images/Kép1.png)  
+
 
 **Hardveres összehasonlító táblázat:**
 
