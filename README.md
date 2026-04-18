@@ -45,6 +45,7 @@ A projekt kódja C++ nyelven készült az Arduino IDE irányelvei alapján. A ha
 
 
 ***ide majd egy kep link jon***
+![AquaSmart Áramkör](images/Kép1.png)
 
 **Hardveres összehasonlító táblázat:**
 
