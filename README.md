@@ -120,7 +120,9 @@ Az akvárium világításának vezérlése nem egy egyszerű ki/be kapcsoló log
 **4.4. Biztonsági Vízszint Felügyelet és Automata Utántöltés**
 Egy digitális bemenetre kötött (`INPUT_PULLUP`) úszókapcsoló figyeli a rendszer vízszintjét. Ennek a funkciónak kiemelkedő rendszerszintű jelentősége van: mivel az AquaSmart hűtési mechanizmusa ventilátoros, intenzív párologtatáson alapul. A vízszint a hűtés során szándékosan csökken. Az úszókapcsoló és az automata utántöltő vízpumpa ezt a kikényszerített párolgási veszteséget kompenzálják. Amikor a vízszint lecsökken, a szoftver azonnal beavatkozik és HIGH jelet küld a szivattyút vezérlő relének, az LCD-n pedig megjeleníti a "V:!!" vészjelzést. Ezzel az önműködő ciklussal a rendszer egyszerre tartja stabilan a hőmérsékletet és a vízmennyiséget, megvédve a szűrőket a szárazon futástól.
 
-***ide majd egy kep link jon***
+
+![AquaSmart](images/Kép2.png)  
+
 
 **5. Tesztelés és a Szimuláció Eredményei**  
 
