@@ -1,5 +1,5 @@
 # AquaSmart V1.0 – Intelligens Akvárium Vezérlő és Szimulációs Rendszer
-## Készítette: Németh János – PVOSN6
+## Készítette: PVOSN6
 ## Dátum: 2026. április 19.
 **Tinkercad projekt link:**  
 https://www.tinkercad.com/things/aAEbDhE30gK-akvarium/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
